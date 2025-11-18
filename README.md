@@ -45,8 +45,8 @@
 ###
 
 <div align="center">
-  <a href="https://open.spotify.com/user/tk746">
-    <img src="https://spotify-recently-played-readme.vercel.app/api?user=tk746&count=5&unique=false" alt="Spotify recently played"  />
+  <a href="https://open.spotify.com/user/trent74-us">
+    <img src="https://spotify-recently-played-readme.vercel.app/api?user=trent74-us&count=5&unique=false" alt="Spotify recently played"  />
   </a>
 </div>
 
